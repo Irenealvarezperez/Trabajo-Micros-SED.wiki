@@ -9,7 +9,7 @@ El presente trabajo consiste en el control de ciertos aspectos de una casa. Las 
 
 A continuación se muestra el conexionado para el correcto montaje de los componentes:
 
-![](E:\Escritorio\Uni\4.Cuarto\PrimerCuatri\SED\Casa_bb.png)
+![](https://github.com/Irenealvarezperez/Trabajo-Micros-SED/tree/main/Documentación/Casa_bb.png)
 
 Para todo el control de los sistemas se ha realizado una app para el movil. A continuación se muestra el aspecto de esta:
 
