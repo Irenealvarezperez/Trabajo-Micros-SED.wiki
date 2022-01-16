@@ -9,7 +9,7 @@ El presente trabajo consiste en el control de ciertos aspectos de una casa. Las 
 
 A continuación se muestra el conexionado para el correcto montaje de los componentes:
 
-![](C:\Users\Irene\Downloads/Casa_bb.png)
+![](/Users/Irene/Downloads/Casa_bb.png)
 
 Para todo el control de los sistemas se ha realizado una app para el movil. A continuación se muestra el aspecto de esta:
 
